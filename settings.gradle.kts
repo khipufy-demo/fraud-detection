@@ -1,3 +1,3 @@
 
-rootProject.name = "frauddetectionservice"
+rootProject.name = "fraud-detection"
 
